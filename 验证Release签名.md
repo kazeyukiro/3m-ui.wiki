@@ -159,7 +159,7 @@ chmod +x 3m-ui-${ARCH}
 
 3M-UI 的二进制完整性已经 fail-closed 保护（`SHA256SUMS` + cosign），但安装器也会下载 Mihomo 核心二进制。Mihomo 的校验情况特殊：
 
-- **Mihomo 官方不发布 `SHA256SUMS` 文件**（已核实 v1.17.0 ~ v1.19.30 全部 404）。
+- **Mihomo 官方不发布 `SHA256SUMS` 文件**
 - 我们改用 **GitHub Release API 的 per-asset `digest` 字段**——GitHub 在上传资产时服务端计算 SHA-256，权威可信。
 - **匿名 GitHub API 限流 60 次/小时/IP**，共享 NAT 或多次重试可能耗尽。
 
